@@ -184,5 +184,4 @@ print(res["equacao"], "| R²:", res["r2"], "| Previsão:", res["previsao_y"])
 ---
 
 ## Materiais de Apoio neste Repositório
-* [RAF.md](RAF.md) — Roteiro pedagógico completo da aula de FastAPI (endpoints, métodos HTTP, Pydantic `BaseModel`/`Field`, assincronismo e tipagem).
 * [GUIA_DEPLOY_VERCEL_STREAMLIT.md](GUIA_DEPLOY_VERCEL_STREAMLIT.md) — Instruções detalhadas de deploy na Vercel e no Streamlit Cloud + solução de problemas comuns.
